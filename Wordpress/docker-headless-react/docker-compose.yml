@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        - VITE_WP_API_BASE=http://localhost/cms-opgave
+    ports:
+      - "4173:80"
